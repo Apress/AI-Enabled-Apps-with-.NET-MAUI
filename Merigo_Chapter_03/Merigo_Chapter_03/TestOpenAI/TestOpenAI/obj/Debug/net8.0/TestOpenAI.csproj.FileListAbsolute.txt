@@ -1,0 +1,14 @@
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\bin\Debug\net8.0\TestOpenAI.exe
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\bin\Debug\net8.0\TestOpenAI.deps.json
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\bin\Debug\net8.0\TestOpenAI.runtimeconfig.json
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\bin\Debug\net8.0\TestOpenAI.dll
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\bin\Debug\net8.0\TestOpenAI.pdb
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.AssemblyInfoInputs.cache
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.AssemblyInfo.cs
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.csproj.CoreCompileInputs.cache
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.dll
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\refint\TestOpenAI.dll
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.pdb
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\TestOpenAI.genruntimeconfig.cache
+C:\Users\cmerigo\source\repos\TestOpenAI\TestOpenAI\obj\Debug\net8.0\ref\TestOpenAI.dll

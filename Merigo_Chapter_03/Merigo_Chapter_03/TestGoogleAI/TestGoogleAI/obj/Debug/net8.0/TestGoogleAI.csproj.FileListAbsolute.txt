@@ -1,0 +1,14 @@
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\bin\Debug\net8.0\TestGoogleAI.exe
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\bin\Debug\net8.0\TestGoogleAI.deps.json
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\bin\Debug\net8.0\TestGoogleAI.runtimeconfig.json
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\bin\Debug\net8.0\TestGoogleAI.dll
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\bin\Debug\net8.0\TestGoogleAI.pdb
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.AssemblyInfoInputs.cache
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.AssemblyInfo.cs
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.csproj.CoreCompileInputs.cache
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.dll
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\refint\TestGoogleAI.dll
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.pdb
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\TestGoogleAI.genruntimeconfig.cache
+C:\Users\cmerigo\source\repos\TestGoogleAI\TestGoogleAI\obj\Debug\net8.0\ref\TestGoogleAI.dll

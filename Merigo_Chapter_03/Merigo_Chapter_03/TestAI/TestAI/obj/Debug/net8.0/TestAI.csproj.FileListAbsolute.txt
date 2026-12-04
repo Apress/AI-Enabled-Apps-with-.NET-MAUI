@@ -1,0 +1,5 @@
+C:\Users\cmerigo\source\repos\TestAI\TestAI\obj\Debug\net8.0\TestAI.csproj.AssemblyReference.cache
+C:\Users\cmerigo\source\repos\TestAI\TestAI\obj\Debug\net8.0\TestAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmerigo\source\repos\TestAI\TestAI\obj\Debug\net8.0\TestAI.AssemblyInfoInputs.cache
+C:\Users\cmerigo\source\repos\TestAI\TestAI\obj\Debug\net8.0\TestAI.AssemblyInfo.cs
+C:\Users\cmerigo\source\repos\TestAI\TestAI\obj\Debug\net8.0\TestAI.csproj.CoreCompileInputs.cache

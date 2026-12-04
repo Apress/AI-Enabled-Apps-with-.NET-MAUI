@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cmerigo\\source\\repos\\myMAUIApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27627DD1-2562-4813-8FDC-97BBCE2A97AC}|myMAUIApp\\myMAUIApp.csproj|c:\\users\\cmerigo\\source\\repos\\mymauiapp\\mymauiapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27627DD1-2562-4813-8FDC-97BBCE2A97AC}|myMAUIApp\\myMAUIApp.csproj|solutionrelative:mymauiapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\cmerigo\\source\\repos\\myMAUIApp\\myMAUIApp\\App.xaml",
+              "RelativeDocumentMoniker": "myMAUIApp\\App.xaml",
+              "ToolTip": "C:\\Users\\cmerigo\\source\\repos\\myMAUIApp\\myMAUIApp\\App.xaml",
+              "RelativeToolTip": "myMAUIApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-12T14:24:54.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

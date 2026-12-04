@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.35821.62 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestOpenAI", "TestOpenAI\TestOpenAI.csproj", "{84371A2C-60CE-4FE9-A69C-1DFD98FCDCF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84371A2C-60CE-4FE9-A69C-1DFD98FCDCF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84371A2C-60CE-4FE9-A69C-1DFD98FCDCF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84371A2C-60CE-4FE9-A69C-1DFD98FCDCF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84371A2C-60CE-4FE9-A69C-1DFD98FCDCF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {08E9EB3F-61CE-4421-BC7F-BD1F2CDB490D}
+	EndGlobalSection
+EndGlobal
